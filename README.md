@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SentinelHash — Tamper-Evident Video Stream Integrity
 
 A software-based system that detects unauthorized modifications in live video
@@ -207,3 +208,7 @@ npm run preview    # serves the production build locally
   storage (e.g., Supabase) and verify on retrieval.
 - The hash chain is conceptually similar to a blockchain's block linking but
   without proof-of-work — the goal is tamper **evidence**, not consensus.
+=======
+# SentinelHash
+SentinelHash – A real-time video integrity monitoring system that uses SHA-256 cryptographic hashing and hash chaining to detect frame-level video tampering and maintain tamper-evident video evidence. Built using React, TypeScript, Vite, and the Web Crypto API.
+>>>>>>> 3686a45207d2eb30d523d314d6673e4e26d10293
